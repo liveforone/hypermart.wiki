@@ -8,6 +8,7 @@
 * [회원팀 바로가기](https://github.com/liveforone/hypermart/wiki/%ED%9A%8C%EC%9B%90%ED%8C%80)
 ### 상품팀
 * 상품과 파일 업로드
+* [상품팀 바로가기](https://github.com/liveforone/hypermart/wiki/%EC%83%81%ED%92%88%ED%8C%80)
 ### 추천팀
 * 상품 추천 관리
 ### 리뷰팀
