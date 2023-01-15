@@ -3,7 +3,7 @@
 <ul>
 <li><a href="https://github.com/liveforone/hypermart/wiki/%ED%9A%8C%EC%9B%90%ED%8C%80">회원팀</a></li>
 <li><a href="https://github.com/liveforone/hypermart/wiki/%EC%83%81%ED%92%88%ED%8C%80">상품팀</a></li>
-<li><a href="">추천팀</a></li>
+<li><a href="https://github.com/liveforone/hypermart/wiki/%EC%B6%94%EC%B2%9C%ED%8C%80">추천팀</a></li>
 <li><a href="">리뷰팀</a></li>
 <li><a href="">주문팀</a></li>
 <li><a href="">장바구니팀</a></li>
